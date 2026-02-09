@@ -205,7 +205,6 @@ Kontribusi sangat diterima! Untuk kontribusi:
 
 - **Issues**: [GitHub Issues](https://github.com/fannass/website-backend-bem-fst/issues)
 - **Email**: bem@fst.unisa.ac.id
-- **Instagram**: [@bemfeb](https://instagram.com/bemfeb)
 
 ## 📄 Lisensi
 
