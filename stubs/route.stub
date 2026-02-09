@@ -1,0 +1,3 @@
+Volt::route('{{tableName}}', '{{tableName}}.index')->name('{{tableName}}');
+Volt::route('{{tableName}}/create', '{{tableName}}.create')->name('{{tableName}}.create');
+Volt::route('{{tableName}}/{id}/edit', '{{tableName}}.edit')->name('{{tableName}}.edit');
